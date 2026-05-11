@@ -1,0 +1,50 @@
+/* ============================================================
+   tokens.css — Variables CSS del sistema de diseño
+   Paleta: Magenta (#d600a8) + Amarillo (#ffd600)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Colores principales ── */
+  --magenta:        #d600a8;
+  --magenta-dark:   #9c0079;
+  --magenta-light:  #ff4dd2;
+  --magenta-glow:   rgba(214, 0, 168, 0.35);
+  --yellow:         #ffd600;
+  --yellow-dark:    #c8a800;
+  --yellow-light:   #ffe566;
+  --yellow-glow:    rgba(255, 214, 0, 0.35);
+
+  /* ── Fondos ── */
+  --bg-base:        #0d0d14;
+  --bg-card:        #13131f;
+  --bg-card-hover:  #1a1a2e;
+  --bg-section:     #101018;
+  --bg-glass:       rgba(255,255,255,0.04);
+
+  /* ── Tipografía ── */
+  --text-primary:   #f0e8ff;
+  --text-secondary: #a898c0;
+  --text-muted:     #6a5f80;
+  --font:           'Outfit', system-ui, sans-serif;
+
+  /* ── Bordes ── */
+  --border-subtle:  rgba(255,255,255,0.07);
+  --border-magenta: rgba(214, 0, 168, 0.4);
+  --border-yellow:  rgba(255, 214, 0, 0.4);
+
+  /* ── Radios ── */
+  --radius-sm:  8px;
+  --radius-md:  14px;
+  --radius-lg:  20px;
+  --radius-xl:  28px;
+
+  /* ── Sombras ── */
+  --shadow-card:   0 4px 24px rgba(0,0,0,0.5);
+  --shadow-glow-m: 0 0 20px var(--magenta-glow);
+  --shadow-glow-y: 0 0 20px var(--yellow-glow);
+
+  /* ── Transición global ── */
+  --transition: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}

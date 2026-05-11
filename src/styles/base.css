@@ -1,0 +1,28 @@
+/* ============================================================
+   base.css — Reset, body y fondo global
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Gradiente de fondo animado */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 40% at 10% 10%, rgba(214,0,168,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 90% 85%, rgba(255,214,0,0.06) 0%, transparent 55%);
+  pointer-events: none;
+  z-index: 0;
+}
